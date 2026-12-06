@@ -1,0 +1,11 @@
+{
+ "client_id": "https://cdn.jsdelivr.net/gh/Vhailors/rc-cimd-x@main/client.json",
+ "client_name": "RC PostAuthz Validation Client",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "grant_types": [
+  "client_credentials"
+ ],
+ "response_types": [],
+ "jwks_uri": "https://cdn.jsdelivr.net/gh/Vhailors/rc-cimd-x@main/jwks.json",
+ "scope": "mcp"
+}
